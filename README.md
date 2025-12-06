@@ -842,7 +842,7 @@ If given more time, I would add:
 
 ## 🎥 Demo Video
 
-**Video Link:** [Google Drive - Invoice QC Demo](YOUR_DRIVE_LINK_HERE)
+**Video Link:** [Google Drive - Invoice QC Demo](https://drive.google.com/file/d/1v4VUjcqCp3l-PXPR3S3GqGMRpLpXA1CB/view?usp=sharing)
 
 **Video Contents:**
 1. Introduction and problem overview (0:00-2:00)
@@ -921,7 +921,7 @@ This project is created as a take-home assignment. All rights reserved.
 
 **Your Name**  
 Email: amansinghrajput8287@gmail.com  
-GitHub: (https://github.com/aman-singh73)
+GitHub: (https://github.com/aman-singh73/invoice_qc-service-amanSingh)
 
 ---
 

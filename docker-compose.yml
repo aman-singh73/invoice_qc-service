@@ -21,3 +21,6 @@ services:
     depends_on:
       - api
     restart: unless-stopped
+
+
+# docker-compose up
